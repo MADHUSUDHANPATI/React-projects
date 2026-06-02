@@ -1,0 +1,30 @@
+.color-style {
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+.container {
+    text-align: center;
+    margin: 30px;
+}
+.container h1 {
+    color: blue
+}
+.each-color {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin: 10px;
+}
+.color-picker input{
+
+    border: 1px solid white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.color-picker input:hover {
+    background-color: black;
+}
